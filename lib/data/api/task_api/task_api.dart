@@ -1,10 +1,8 @@
 import 'package:dio/dio.dart';
-import 'package:shop_app/core/providers/auth_provider.dart';
-import 'package:shop_app/core/services/api/dio_client.dart';
-import 'package:shop_app/utils/constants/api_end_points.dart';
-import 'package:shop_app/utils/constants/routes_constants.dart';
-import 'package:shop_app/utils/routes/router.dart';
-import '../../../providers/task_provider.dart';
+import 'package:note_app/business_logic/auth_provider.dart';
+import 'package:note_app/business_logic/task_provider.dart';
+import 'package:note_app/data/api/dio_client.dart';
+import 'package:note_app/utils/constants/api_end_points.dart';
 
 class TaskApi {
   final DioClient dioClient = DioClient(TaskProvider.dio);

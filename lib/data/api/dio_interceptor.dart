@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:note_app/business_logic/appearance_provider.dart';
 import 'package:note_app/business_logic/auth_provider.dart';
 import 'package:note_app/data/api/dio_exception.dart';
+import 'package:note_app/ui/shared/widgets/alert_dialog.dart';
 import 'package:note_app/utils/constants/colors_constants.dart';
 import 'package:note_app/utils/routes/router.dart';
 import 'package:note_app/utils/themes/text_theme.dart';

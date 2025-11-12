@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:shop_app/core/services/api/dio_interceptor.dart';
+import 'package:note_app/data/api/dio_interceptor.dart';
 
 import '../../../utils/constants/api_end_points.dart';
 
@@ -11,8 +11,8 @@ class DioClient {
     
       ..interceptors.add(DioInterceptor())
       ..options.baseUrl = ApiEndPoints.baseUrl
-      ..options.connectTimeout = ApiEndPoints.connectTimeout
-      ..options.receiveTimeout = ApiEndPoints.receiveTimeout
+      ..options.connectTimeout = Duration(seconds: 5)
+      ..options.receiveTimeout = Duration(seconds: 5)
       ..options.responseType = ResponseType.json;
   }
 
