@@ -1,15 +1,7 @@
 import 'package:dio/dio.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:shop_app/core/providers/appearance_provider.dart';
-import 'package:shop_app/core/providers/auth_provider.dart';
-import 'package:shop_app/core/providers/task_provider.dart';
-import 'package:shop_app/core/services/api/dio_exception.dart';
-import 'package:shop_app/core/services/api/task_api/task_api.dart';
-import 'package:shop_app/ui/shared/widgets/alert_dialog.dart';
-import 'package:shop_app/utils/constants/colors_constants.dart';
-import 'package:shop_app/utils/themes/text_theme.dart';
-import '../../../utils/routes/router.dart';
+
 
 class DioInterceptor extends Interceptor {
   @override
