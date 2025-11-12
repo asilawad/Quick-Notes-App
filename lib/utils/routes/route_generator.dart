@@ -1,13 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:shop_app/ui/view/auth/forget_password_view.dart';
-import 'package:shop_app/ui/view/home/search/search_view.dart';
-import 'package:shop_app/utils/constants/routes_constants.dart';
-import 'package:shop_app/ui/view/auth/signup_view.dart';
-import '../../ui/view/auth/login_view.dart';
-import '../../ui/view/auth/reset-ptassword_view.dart';
-import '../../ui/view/home/home_view.dart';
-import '../../ui/view/home/settings/language_view.dart';
-import '../../ui/view/home/settings/settings_view.dart';
+import 'package:note_app/utils/constants/routes_constants.dart';
 
 class RouteGenerator {
   static Route<dynamic> generateRoutes(RouteSettings settings) {

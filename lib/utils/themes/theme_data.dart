@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:shop_app/utils/constants/colors_constants.dart';
-import 'package:shop_app/utils/themes/text_theme.dart';
+import 'package:note_app/utils/constants/colors_constants.dart';
+import 'package:note_app/utils/themes/text_theme.dart';
 
 // flutter upgrade
 class AppTheme {
